@@ -56,6 +56,10 @@ A guide for turning recurring work into clear, repeatable procedures through pro
 
 A framework for assessing operational issues, determining urgency, identifying ownership, communicating business impact, and tracking resolution.
 
+### [Vendor Selection and Negotiation](vendor-selection-negotiation.md)
+
+A practical framework for defining vendor requirements, comparing proposals, evaluating total cost and operational fit, negotiating pricing and contract terms, documenting selection decisions, and transitioning new vendors into performance management.
+
 ### [Vendor Performance Management](vendor-performance-management.md)
 
 A structured approach to defining vendor expectations, tracking service quality, reviewing recurring issues, verifying invoices, and managing corrective action.
