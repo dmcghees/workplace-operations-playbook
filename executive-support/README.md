@@ -8,7 +8,7 @@ Strong executive support is more than calendar management.
 
 It requires organization, judgment, communication, prioritization, discretion, follow-through, and the ability to keep multiple workstreams moving while protecting an executive's time and attention.
 
-These guides focus on building practical systems for managing calendars, meetings, communication, priorities, travel, information flow, and recurring executive workflows.
+These guides focus on building practical systems for managing calendars, meetings, communication, priorities, travel, information flow, recurring executive workflows, and the exceptions that require intervention when work begins to stall.
 
 ## Guides
 
@@ -16,25 +16,25 @@ These guides focus on building practical systems for managing calendars, meeting
 
 A practical approach to managing complex calendars, prioritizing competing requests, protecting focus time, coordinating stakeholders, and resolving scheduling conflicts.
 
+### [Executive Communications Management](executive-communications-management.md)
+
+A practical system for managing executive-facing communication, inbox triage, routing requests, drafting responses, tracking follow-up, defining service expectations, and surfacing communication exceptions.
+
 ### [Executive Meeting Support](executive-meeting-support.md)
 
-A framework for preparing meetings, organizing materials, tracking decisions, documenting action items, and making sure follow-up actually happens.
+A framework for preparing meetings, organizing materials, tracking decisions, documenting action items, managing the full meeting lifecycle, and identifying follow-up that is overdue or blocked.
+
+### [Executive Priority Management](executive-priority-management.md)
+
+A framework for translating competing requests, deadlines, meetings, and commitments into a clear view of what requires executive attention, including priority aging, blocked work, ownership gaps, and exception reporting.
+
+### [Executive Support Operating Rhythm](executive-support-operating-rhythm.md)
+
+A repeatable daily, weekly, monthly, and quarterly structure for keeping executive support proactive rather than reactive.
 
 ### [Executive Travel Coordination](executive-travel-coordination.md)
 
 A guide for coordinating transportation, lodging, schedules, confirmations, contingency planning, and consolidated travel information.
-
-### [Executive Communications Management](executive-communications-management.md)
-
-A practical system for managing executive-facing communication, inbox triage, routing requests, drafting responses, tracking follow-up, and maintaining appropriate confidentiality.
-
-### [Executive Priority Management](executive-priority-management.md)
-
-A framework for translating competing requests, deadlines, meetings, and commitments into a clear view of what requires executive attention.
-
-### [Executive Support Operating Rhythm](executive-support-operating-rhythm.md)
-
-A repeatable daily, weekly, and monthly structure for keeping executive support proactive rather than reactive.
 
 ## Executive Support Principles
 
@@ -48,18 +48,49 @@ Strong support reduces unnecessary decisions, interruptions, and administrative 
 
 ### Understand the Why
 
-A calendar invitation may represent a client relationship, leadership decision, hiring priority, operational issue, or strategic commitment.
+A calendar invitation, email, or approval request may represent a client relationship, leadership decision, hiring priority, operational issue, or strategic commitment.
 
 Understanding context makes prioritization more effective.
 
 ### Maintain Clear Ownership
 
-Every commitment should have:
+Every important commitment should have:
 
 * An owner
+* A next action
 * A deadline when appropriate
-* A clear next action
 * A follow-up method
+* A clear completion condition
+
+### Manage Workflows, Not Just Tasks
+
+Executive support becomes more useful when work is managed as a process rather than a list of isolated requests.
+
+For example:
+
+* A meeting is not complete just because it happened
+* A message is not resolved just because it was forwarded
+* A priority is not healthy just because it appears on a list
+* A delegated task is not complete until the expected outcome is confirmed
+
+Strong support makes the next action, owner, deadline, and exception visible.
+
+### Surface Exceptions
+
+The most useful reporting does not simply count activity.
+
+It identifies where work is stalled.
+
+Examples include:
+
+* Meeting follow-up overdue
+* Executive decision blocking another team
+* Stakeholder communication overdue
+* Delegated task past deadline
+* Priority with no owner
+* Preparation material missing before a critical meeting
+
+The goal is to direct attention toward the items that actually require intervention.
 
 ### Prepare Before the Moment
 
@@ -115,13 +146,32 @@ A practical executive support system may include:
 | Area | Tool or Process |
 | --- | --- |
 | Calendar | Calendar management framework |
-| Priorities | Executive priority tracker |
-| Meetings | Meeting preparation and follow-up system |
-| Communication | Inbox and request triage |
+| Priorities | Executive priority and exception tracker |
+| Meetings | Meeting lifecycle and follow-up system |
+| Communication | Inbox triage, routing, and service-level framework |
 | Travel | Consolidated travel itinerary |
-| Decisions | Decision and action log |
+| Decisions | Decision and aging log |
 | Follow-Up | Outstanding commitments tracker |
+| Reporting | Exception dashboard |
 | Weekly Planning | Executive weekly brief |
+
+## Executive Workflow Model
+
+A strong executive support system should make it easy to answer:
+
+**What needs attention?**
+
+**Who owns the next action?**
+
+**When is it due?**
+
+**Who is waiting?**
+
+**What is blocked?**
+
+**What happens if the deadline is missed?**
+
+This turns executive support from reactive administration into operational management.
 
 ## Daily Executive Support Questions
 
@@ -133,6 +183,7 @@ At the beginning of the day:
 * Are any decisions or responses overdue?
 * Are there changes that need to be communicated?
 * Is anything happening tomorrow that requires preparation today?
+* Is any stakeholder waiting on an update?
 
 At the end of the day:
 
@@ -141,6 +192,7 @@ At the end of the day:
 * Are tomorrow's meetings confirmed?
 * Are important requests still waiting?
 * Did any priorities change?
+* Did anything become overdue or blocked?
 
 ## Weekly Executive Support Review
 
@@ -161,18 +213,23 @@ A weekly review may include:
 * Projects
 * Leadership requests
 * Outstanding approvals
+* Aging or blocked items
 
 ### Meetings
 
 * Upcoming preparation
 * Materials needed
 * Follow-up from previous meetings
+* Open actions
+* Decision status
 
 ### Communication
 
 * Important unanswered requests
 * Messages requiring executive review
 * Delegated items awaiting completion
+* Stakeholder updates due
+* Communication exceptions
 
 ### Travel
 
@@ -188,18 +245,50 @@ A weekly review may include:
 * Unresolved decisions
 * Late materials
 * Stakeholder communication gaps
+* Tasks with unclear ownership
+* Work blocked by executive action
+
+## Actionable Executive Reporting
+
+Weak reporting focuses only on activity.
+
+Examples:
+
+> 14 meetings completed.
+
+> 35 unread messages.
+
+> 12 open priorities.
+
+Stronger reporting explains where intervention is needed.
+
+Example:
+
+> 14 executive priorities are currently open.
+
+* 9 progressing normally
+* 2 decisions are blocking other teams
+* 1 delegated action is overdue
+* 1 stakeholder update is due
+* 1 item has no assigned owner
+
+This helps leadership focus attention where it creates the most value.
 
 ## Skills Demonstrated
 
 These guides demonstrate:
 
 * Executive Support
+* Executive Operations
 * Calendar Management
 * Meeting Coordination
 * Travel Coordination
 * Priority Management
 * Stakeholder Communication
 * Executive Communications
+* Decision Tracking
+* Exception Management
+* Workflow Management
 * Project Coordination
 * Documentation
 * Follow-Through
@@ -207,6 +296,7 @@ These guides demonstrate:
 * Time Management
 * Cross-Functional Coordination
 * Operational Planning
+* Process Improvement
 
 ## Key Takeaway
 
@@ -214,4 +304,8 @@ Strong executive support creates leverage.
 
 The goal is not simply to manage an executive's administrative tasks.
 
-It is to create structure around their time, information, commitments, and priorities so they can focus more effectively on decisions and leadership.
+It is to create structure around their time, information, decisions, commitments, and priorities so important work moves forward with clear ownership and fewer avoidable bottlenecks.
+
+The strongest support systems do not just show what is happening.
+
+They show what is stuck, who is waiting, what requires attention, and what needs to happen next.
