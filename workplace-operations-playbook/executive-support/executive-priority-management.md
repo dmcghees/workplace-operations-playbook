@@ -406,7 +406,161 @@ At the end of the day:
 
 ---
 
-# 19. Signs the System Is Working
+# 19. Priority Exception and Aging Review
+
+A priority list shows what matters.
+
+An exception review shows where executive attention or intervention is actually required.
+
+The purpose is to prevent important commitments from remaining visible but inactive.
+
+## Priority Aging
+
+Track how long important items remain unresolved.
+
+| Priority | Item | Owner | Date Opened | Due Date | Age | Status |
+| --- | --- | --- | --- | --- | ---: | --- |
+| P1 | Client Decision | Executive | [Date] | [Date] | 1 day | Pending |
+| P2 | Candidate Approval | Executive | [Date] | [Date] | 3 days | At Risk |
+| P2 | Vendor Contract | Legal | [Date] | [Date] | 5 days | Waiting |
+| P3 | Budget Review | Finance | [Date] | [Date] | 2 days | In Progress |
+
+Age alone does not determine risk.
+
+An item should be evaluated based on its deadline, impact, dependencies, and current progress.
+
+## Exception Flags
+
+Flag an item when:
+
+* Deadline has passed
+* Deadline is approaching with no progress
+* No owner has been assigned
+* Executive decision is overdue
+* Delegated work is overdue
+* Another team is blocked waiting for executive action
+* A stakeholder is waiting for an update
+* Item has remained unchanged beyond the expected timeframe
+* Required context is still missing
+* Priority level no longer matches business impact
+
+## Executive Attention Queue
+
+Not every exception requires executive action.
+
+Separate issues into:
+
+### Executive Action Required
+
+Examples:
+
+* Decision overdue
+* Approval required
+* Conflicting strategic priorities
+* Sensitive stakeholder issue
+
+### Support Action Required
+
+Examples:
+
+* Missing briefing material
+* Scheduling issue
+* Follow-up communication
+* Additional context needed
+
+### Other Owner Action Required
+
+Examples:
+
+* Legal review
+* Finance analysis
+* Hiring manager feedback
+* Project update
+
+This prevents the executive from becoming the default owner of every unresolved item.
+
+## Exception Dashboard
+
+| Item | Priority | Exception | Current Owner | Blocked Party | Days Overdue | Action Needed |
+| --- | --- | --- | --- | --- | ---: | --- |
+| Candidate Offer | P1 | Approval overdue | Executive | Recruiting | 1 | Approve / Decline |
+| Vendor Contract | P2 | Legal review overdue | Legal | Operations | 2 | Legal follow-up |
+| Client Response | P1 | Stakeholder update due | Support | Client | 1 | Send update |
+| Project Decision | P2 | No owner | Unassigned | Project Team | 3 | Assign owner |
+
+## Weekly Exception Review
+
+During the weekly executive priority review:
+
+1. Review overdue P1 and P2 items.
+2. Identify decisions blocking other people.
+3. Review delegated work past deadline.
+4. Identify stakeholders awaiting communication.
+5. Review items with no owner.
+6. Determine whether any priorities should be downgraded or removed.
+7. Confirm the next action for every material exception.
+
+## Decision Aging
+
+Executive decisions deserve separate visibility when they are blocking work.
+
+| Decision | Requested | Needed By | Blocked Work | Status | Risk |
+| --- | --- | --- | --- | --- | --- |
+| Approve Vendor | Monday | Thursday | Implementation | Pending | Medium |
+| Select Candidate | Tuesday | Wednesday | Offer Process | Overdue | High |
+| Approve Budget | Friday | Next Monday | Event Planning | Ready | Low |
+
+This helps distinguish a decision that is simply open from one that is actively slowing the organization down.
+
+## Stakeholder Waiting List
+
+Track situations where another person is waiting for executive or organizational action.
+
+| Stakeholder | Waiting For | Owner | Update Due | Status |
+| --- | --- | --- | --- | --- |
+| Candidate | Hiring Decision | Executive | Wednesday | Due |
+| Vendor | Contract Approval | Legal | Friday | Pending |
+| Department Lead | Budget Decision | Executive | Thursday | At Risk |
+
+Even when the decision is not ready, the stakeholder may still need an update.
+
+## Actionable Priority Reporting
+
+Instead of:
+
+> The executive has 14 open priorities.
+
+Report:
+
+> 14 priorities are currently open.
+
+* 9 progressing normally
+* 2 decisions are blocking other teams
+* 1 delegated task is overdue
+* 1 stakeholder update is due today
+* 1 item has no assigned owner
+
+This gives the executive a clearer view of where attention will have the greatest impact.
+
+## Key Principle
+
+Priority management should not only answer:
+
+**What is important?**
+
+It should also answer:
+
+**What is stuck?**
+
+**Who is waiting?**
+
+**What is overdue?**
+
+**What needs intervention now?**
+
+---
+
+# 20. Signs the System Is Working
 
 A strong priority system makes it easier to answer:
 
@@ -426,6 +580,8 @@ If those answers require searching through multiple inboxes and chat threads, th
 Executive priority management is about reducing noise and making important work visible.
 
 Strong support gives executives a clear view of what requires their attention, what can be delegated, what is blocked, and what needs to happen next.
+
+The strongest systems also surface aging, exceptions, blocked stakeholders, overdue decisions, and ownership gaps so attention can be directed where it has the greatest operational impact.
 
 The goal is not to manage every detail for the executive.
 
