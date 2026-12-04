@@ -83,7 +83,149 @@ Can be handled through an established process.
 
 ---
 
-# 4. Identify the Real Request
+# 4. Communication Service Levels and Routing
+
+Communication categories become more useful when each one has an expected action, owner, and escalation path.
+
+The goal is not to respond to every message immediately.
+
+The goal is to make sure important communication receives the right level of attention within an appropriate timeframe.
+
+## Communication Routing Matrix
+
+| Communication Type | Primary Owner | Expected Action | Target | Escalation |
+| --- | --- | --- | --- | --- |
+| Critical / Urgent | Executive Support | Surface immediately and provide context | Immediate | Executive |
+| Executive Decision Required | Executive | Review and decide | By required deadline | Flag before deadline risk |
+| Executive Response Required | Executive / Support | Draft or send response | Based on business need | Flag when overdue |
+| Delegated Request | Assigned Owner | Complete requested action | Defined due date | Follow up with owner |
+| Routine Operational Request | Appropriate Function | Route and resolve | Standard service expectation | Functional lead |
+| Information Only | Executive Support | Summarize or file | No action required | None |
+
+Targets should be adjusted to the organization's actual working norms rather than treated as universal deadlines.
+
+## Communication Workflow
+
+```text
+Message Received
+      ↓
+Action Required?
+      ↓
+No → Summarize / File / Close
+      ↓
+Yes
+      ↓
+Who Owns the Action?
+      ↓
+Executive / Executive Support / Another Team
+      ↓
+Assign Due Date or Expected Response
+      ↓
+Track Until Response or Action Complete
+      ↓
+Close
+```
+
+## Executive Decision Queue
+
+Messages requiring executive judgment should be separated from general inbox traffic.
+
+| Request | Requestor | Decision Needed | Deadline | Context Ready | Status |
+| --- | --- | --- | --- | --- | --- |
+| Vendor Renewal | Operations | Approve renewal | Friday | Yes | Pending |
+| Candidate Offer | Recruiting | Approve compensation | Wednesday | Yes | Pending |
+| Client Request | Sales | Approve exception | Today | Partial | At Risk |
+
+Executive Support should ensure the executive has enough context to act efficiently.
+
+## Delegated Request Tracking
+
+A delegated request should not disappear simply because it was forwarded.
+
+Track:
+
+* Assigned owner
+* Required action
+* Expected completion date
+* Whether the requestor needs an update
+* Completion status
+
+### Example
+
+| Request | Owner | Due | Requestor Update Due | Status |
+| --- | --- | --- | --- | --- |
+| Building Access Question | Workplace | Tuesday | Tuesday | Complete |
+| Contract Review | Legal | Thursday | Friday | In Progress |
+| Budget Detail | Finance | Wednesday | Wednesday | Pending |
+
+## Communication Exception Flags
+
+Flag communication when:
+
+* A critical message has not been acknowledged
+* An executive decision is approaching its deadline
+* Executive response is overdue
+* A delegated request has no owner
+* A delegated request is overdue
+* A stakeholder was promised an update and has not received one
+* A message has been repeatedly forwarded without clear ownership
+* A request remains unresolved beyond the expected service period
+
+## Communication Exception Report
+
+| Item | Type | Owner | Due | Exception | Next Action |
+| --- | --- | --- | --- | --- | --- |
+| Vendor Approval | Decision | Executive | Friday | Decision overdue | Executive review |
+| Client Follow-Up | Response | Executive Support | Thursday | Update not sent | Send status update |
+| Access Request | Delegated | IT | Wednesday | Owner overdue | Follow up with IT |
+
+## Candidate, Client, and Stakeholder Updates
+
+Sometimes the final answer is not available by the expected deadline.
+
+In those situations, communication should still occur.
+
+Example:
+
+> We are still completing the internal review and expect to have another update by Friday.
+
+A status update is often better than silence.
+
+## Actionable Communication Reporting
+
+Instead of:
+
+> Executive inbox contains 35 unread messages.
+
+Report:
+
+* 3 decisions require executive attention
+* 2 delegated requests are overdue
+* 1 external stakeholder update is due today
+* 4 items are waiting on other teams
+* No critical communication is unresolved
+
+Unread-message volume measures inbox activity.
+
+Exception reporting measures operational risk.
+
+## Key Principle
+
+Executive communication should be managed as a workflow, not simply an inbox.
+
+Every important request should make clear:
+
+**Who owns the next action?**
+
+**When is it due?**
+
+**Who needs to be updated?**
+
+**What happens if it stalls?**
+
+---
+
+# 5. Identify the Real Request
 
 Messages are not always clear.
 
@@ -100,7 +242,7 @@ Instead of forwarding every message, provide context when useful.
 
 ---
 
-# 5. Route Requests Appropriately
+# 6. Route Requests Appropriately
 
 Examples:
 
@@ -117,7 +259,7 @@ Routing reduces unnecessary executive involvement.
 
 ---
 
-# 6. Use Clear Subject Lines
+# 7. Use Clear Subject Lines
 
 When drafting or forwarding messages, make the required action obvious.
 
@@ -133,7 +275,7 @@ Good subject lines reduce cognitive load.
 
 ---
 
-# 7. Draft Executive Responses
+# 8. Draft Executive Responses
 
 When authorized to draft, match:
 
@@ -149,7 +291,7 @@ Avoid making commitments the executive has not approved.
 
 ---
 
-# 8. Provide Context With Drafts
+# 9. Provide Context With Drafts
 
 When sending a draft for review, include:
 
@@ -167,7 +309,7 @@ This helps the executive review the message quickly.
 
 ---
 
-# 9. Manage Executive Inbox Categories
+# 10. Manage Executive Inbox Categories
 
 A lightweight system might include:
 
@@ -182,7 +324,7 @@ Avoid building an overly complex folder system that takes more time to maintain 
 
 ---
 
-# 10. Track Important Follow-Up
+# 11. Track Important Follow-Up
 
 Some messages require action beyond the initial response.
 
@@ -198,7 +340,7 @@ This prevents email from becoming the only task management system.
 
 ---
 
-# 11. Manage Delegated Communication
+# 12. Manage Delegated Communication
 
 When a request is delegated:
 
@@ -213,7 +355,7 @@ Forwarding a message does not automatically create ownership.
 
 ---
 
-# 12. Manage Shared or Executive Inboxes
+# 13. Manage Shared or Executive Inboxes
 
 When supporting a shared or executive inbox:
 
@@ -230,7 +372,7 @@ Important requests should not remain unresolved simply because ownership was unc
 
 ---
 
-# 13. Create Communication Summaries
+# 14. Create Communication Summaries
 
 When message volume is high, a summary may be more useful than forwarding everything.
 
@@ -262,7 +404,7 @@ This gives the executive a clear view of communication requiring attention.
 
 ---
 
-# 14. Protect Sensitive Information
+# 15. Protect Sensitive Information
 
 Executive communication may contain:
 
@@ -286,7 +428,7 @@ Do not move sensitive information into general trackers unless appropriate.
 
 ---
 
-# 15. Handle External Stakeholders Professionally
+# 16. Handle External Stakeholders Professionally
 
 External communication may involve:
 
@@ -311,7 +453,7 @@ Executive communication often represents the organization itself.
 
 ---
 
-# 16. Manage Response Expectations
+# 17. Manage Response Expectations
 
 Not every message requires an immediate response.
 
@@ -325,7 +467,7 @@ A clear acknowledgment can prevent repeated follow-up.
 
 ---
 
-# 17. Escalation Guidelines
+# 18. Escalation Guidelines
 
 Escalate communication when:
 
@@ -341,7 +483,7 @@ Avoid escalating matters that established processes can resolve.
 
 ---
 
-# 18. Avoid Communication Bottlenecks
+# 19. Avoid Communication Bottlenecks
 
 Warning signs include:
 
@@ -356,7 +498,7 @@ The communication process should reduce bottlenecks rather than create them.
 
 ---
 
-# 19. Daily Communication Review
+# 20. Daily Communication Review
 
 ## Morning
 
@@ -381,7 +523,7 @@ The communication process should reduce bottlenecks rather than create them.
 
 ---
 
-# 20. Example Scenario
+# 21. Example Scenario
 
 ## Situation
 
@@ -403,10 +545,13 @@ Executive support introduces:
 4. Draft responses with context
 5. Follow-up tracking
 6. A short daily executive communication summary
+7. Service expectations and exception reporting
 
 ## Result
 
 The executive spends less time sorting messages and more time responding to items that actually require executive judgment.
+
+Outstanding requests become easier to track, delegated work remains visible, and stakeholders can be updated before communication gaps become larger problems.
 
 ---
 
@@ -441,6 +586,8 @@ Executive communications management is about filtering noise without blocking in
 
 Strong support makes important requests visible, routes routine work appropriately, provides useful context, protects sensitive information, and ensures communication receives the right level of attention.
 
+The strongest systems go one step further by tracking ownership, deadlines, stakeholder updates, and exceptions so unresolved communication does not become hidden operational risk.
+
 The goal is not to put another person between the executive and everyone else.
 
-The goal is to make communication more intentional and manageable.
+The goal is to make communication more intentional, accountable, and manageable.
