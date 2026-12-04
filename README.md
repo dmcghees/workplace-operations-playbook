@@ -76,6 +76,12 @@ A reference guide for measuring facilities performance, onboarding readiness, ve
 
 A practical guide for building lightweight operational systems in small companies and growing teams, including ownership, documentation, vendors, onboarding, budgets, shared requests, risk coverage, and deciding when additional structure is actually necessary.
 
+# Executive Support
+
+### [Executive Support](executive-support/README.md)
+
+Practical systems for executive calendar management, meeting preparation, communication, travel coordination, priority management, and recurring leadership support.
+
 ---
 
 ## Workplace Projects
