@@ -297,7 +297,204 @@ Executive support can follow up on overdue items without becoming responsible fo
 
 ---
 
-# 15. Prepare for the Next Meeting
+# 15. Meeting Lifecycle Management
+
+A meeting should not be considered complete simply because the conversation ended.
+
+For executive support, the full meeting lifecycle includes preparation, execution, decisions, follow-up, and closure.
+
+## Meeting Lifecycle
+
+```text
+Requested
+   ↓
+Preparing
+   ↓
+Ready
+   ↓
+Meeting Complete
+   ↓
+Follow-Up Open
+   ↓
+Closed
+```
+
+Each stage should have a clear owner and completion requirement.
+
+## Stage Definitions
+
+### Requested
+
+The meeting has been proposed but logistics or purpose may still need clarification.
+
+**Owner:** Executive Support or meeting organizer
+
+**Required Before Advancing:**
+
+* Purpose confirmed
+* Required attendees identified
+* Meeting length established
+* Executive participation confirmed
+* Timing requirements understood
+
+**Risk Flags:**
+
+* Request has no clear purpose
+* Executive attendance may not be necessary
+* Required decision maker is unavailable
+* Meeting deadline is unclear
+
+---
+
+### Preparing
+
+The meeting has been accepted and preparation is underway.
+
+**Owner:** Executive Support and assigned content owners
+
+**Required Before Advancing:**
+
+* Calendar invitation confirmed
+* Agenda created when appropriate
+* Materials requested
+* Logistics confirmed
+* Previous action items reviewed
+* Executive preparation needs identified
+
+**Risk Flags:**
+
+* Materials overdue
+* Agenda missing
+* Required attendee not confirmed
+* Meeting conflicts with a higher priority
+* Preparation time unavailable
+
+---
+
+### Ready
+
+The meeting is fully prepared.
+
+**Owner:** Executive Support
+
+A meeting is considered ready when:
+
+* Required participants are confirmed
+* Logistics are complete
+* Materials are available
+* Executive has necessary context
+* Decisions required are identified
+* Previous open actions have been reviewed
+
+**Risk Flag:**
+
+A meeting scheduled to begin soon should be flagged if any critical preparation item remains incomplete.
+
+---
+
+### Meeting Complete
+
+The scheduled conversation has occurred.
+
+This stage does not automatically mean the workflow is finished.
+
+**Owner:** Meeting owner or Executive Support
+
+Immediately after the meeting, confirm:
+
+* Decisions were captured
+* Action items were identified
+* Action owners were assigned
+* Deadlines were recorded when required
+* Open questions were documented
+* Required stakeholder communication was identified
+
+The meeting moves to **Follow-Up Open** when additional action remains.
+
+If no follow-up is required, it may move directly to **Closed**.
+
+---
+
+### Follow-Up Open
+
+The meeting created actions, decisions, or communication that remain outstanding.
+
+**Owner:** Individual action owners, coordinated by Executive Support when appropriate
+
+Track:
+
+| Action | Owner | Due Date | Status | Follow-Up Date |
+| --- | --- | --- | --- | --- |
+| [Action] | [Owner] | [Date] | In Progress | [Date] |
+| [Action] | [Owner] | [Date] | Pending | [Date] |
+
+Executive Support should maintain visibility without becoming the owner of every action.
+
+---
+
+### Closed
+
+A meeting workflow is closed when:
+
+* Required decisions are recorded
+* Action items have owners
+* Required immediate communication has been sent
+* Completed actions are documented
+* Remaining work has transferred into the appropriate project or task system
+
+Closure means the meeting no longer requires active administrative follow-up.
+
+# Meeting Exceptions
+
+Instead of reporting only how many meetings occurred, Executive Support should identify meetings where the workflow has stalled.
+
+## Exception Flags
+
+Flag a meeting when:
+
+* Materials are overdue before the meeting
+* Meeting occurred but decisions were not recorded
+* Action items exist without owners
+* Action items exist without deadlines when deadlines are required
+* An assigned action is overdue
+* Executive approval is blocking follow-up
+* A required stakeholder update has not been sent
+* The same unresolved issue appears repeatedly in recurring meetings
+
+## Meeting Exception Report
+
+| Meeting | Exception | Owner | Due Date | Days Overdue | Next Action |
+| --- | --- | --- | --- | ---: | --- |
+| Leadership Review | Action owner missing | Executive Support | [Date] | 1 | Confirm owner |
+| Vendor Review | Executive decision pending | Executive | [Date] | 2 | Escalate decision |
+| Project Meeting | Stakeholder update overdue | Project Lead | [Date] | 1 | Send update |
+
+# Actionable Reporting
+
+Instead of:
+
+> 12 executive meetings were completed this week.
+
+A more useful operational report might show:
+
+> 12 executive meetings occurred this week.
+
+* 8 fully closed
+* 2 awaiting assigned follow-up
+* 1 executive decision overdue
+* 1 stakeholder communication outstanding
+
+This identifies where intervention is needed rather than simply reporting meeting volume.
+
+# Key Principle
+
+The meeting itself is an event.
+
+The work created by the meeting is a workflow.
+
+Strong executive support manages both.
+
+# 16. Prepare for the Next Meeting
 
 Recurring meetings should build on the previous one.
 
@@ -314,7 +511,7 @@ This creates continuity.
 
 ---
 
-# 16. Manage Meeting Overload
+# 17. Manage Meeting Overload
 
 Executives may accumulate recurring meetings over time.
 
@@ -331,7 +528,7 @@ Meeting support should include helping reduce unnecessary meetings, not simply a
 
 ---
 
-# 17. Support Sensitive Meetings
+# 18. Support Sensitive Meetings
 
 Some meetings may involve:
 
@@ -352,7 +549,7 @@ For sensitive meetings:
 
 ---
 
-# 18. Meeting Risk Signals
+# 19. Meeting Risk Signals
 
 Watch for:
 
@@ -369,7 +566,7 @@ These often indicate that the meeting process needs improvement.
 
 ---
 
-# 19. Executive Meeting Checklist
+# 20. Executive Meeting Checklist
 
 ## Before
 
